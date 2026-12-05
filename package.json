@@ -1,0 +1,31 @@
+{
+  "name": "ppai-g2",
+  "version": "1.0.0",
+  "description": "CU 28 - Registrar recepción de bolsín",
+  "main": "server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "db:reset": "node persistencia/scripts/reiniciarBase.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/castilloagus0/PPAI-G2.git"
+  },
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/castilloagus0/PPAI-G2/issues"
+  },
+  "homepage": "https://github.com/castilloagus0/PPAI-G2#readme",
+  "dependencies": {
+    "sequelize": "^6.37.8",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
